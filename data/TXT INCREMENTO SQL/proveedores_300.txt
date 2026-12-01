@@ -1,0 +1,301 @@
+id_proveedor|nombre_proveedor|telefono|direccion|ruc|estado
+51|Comercializadora Tahuantinsuyo de Insumos E.I.R.L.|939986987|Psje. Oscar R. Benavides 2065, Callao|20237756844|1
+52|Industrias Cusco Imperial S.A.|936455681|Jr. Canadá 4666, Chaclacayo|20521756561|1
+53|Representaciones Central de Aceites S.A.C.|957616987|Av. Nicolás de Piérola 4248, La Perla|20595054843|1
+54|Grupo Machu Picchu de Enlatados E.I.R.L.|988093208|Av. Néstor Gambetta 3617, Bellavista|20743157886|1
+55|Industrias Amazonas de Granos S.A.|984864887|Calle Nicolás de Piérola 1759, San Luis|20730026111|1
+56|Distribuidora Santa Rosa de Conservas S.A.|987534778|Calle Nicolás de Piérola 4669, Ate|20715022479|1
+57|Inversiones Marañón de Granos S.R.L.|947267147|Jr. Arequipa 1694, San Borja|20791453942|1
+58|Grupo San Martín E.I.R.L.|931908452|Av. Perú 4876, La Perla|20366813706|1
+59|Importadora Los Olivos de Cuidado Personal S.R.L.|984162294|Psje. Garcilaso de la Vega 3298, Santa Anita|20902805100|1
+60|Comercializadora El Sol S.A.A.|950087547|Jr. La Marina 4176, Magdalena del Mar|20565759460|1
+61|Servicios Generales del Norte de Conservas E.I.R.L.|995793186|Av. Separadora Industrial 1520, Ate|20681978225|1
+62|Industrias El Sol de Fideos S.A.A.|970283822|Av. Alfonso Ugarte 2334, Pueblo Libre|20353039734|1
+63|Importadora Machu Picchu S.R.L.|964725877|Av. Primavera 4398, Lince|20767870656|1
+64|Negocios Lima Sur de Cuidado Personal S.A.C.|956820525|Psje. Mariátegui 4510, Miraflores|20709501012|1
+65|Abarrotes Huascarán de Productos Básicos S.A.A.|994948214|Av. Nicolás de Piérola 1503, San Juan de Lurigancho|20387809857|1
+66|Servicios Generales Nuevo Mundo de Snacks S.A.|954914524|Jr. Próceres 213, San Borja|20779982841|1
+67|Comercial del Pacífico S.A.C.|918955799|Av. Tacna 2689, Miraflores|20265115072|1
+68|Corporación Nacional de Embutidos S.A.A.|964506045|Jr. La Marina 2532, San Borja|20437661694|1
+69|Distribuidora Nacional S.A.C.|911028594|Av. Nicolás de Piérola 4836, Surquillo|20930767868|1
+70|Comercial Continental S.A.C.|908864230|Av. Petit Thouars 4533, Bellavista|20828704371|1
+71|Distribuidora Arequipa Norte S.A.A.|958500370|Av. El Derby 1335, Santiago de Surco|20455976007|1
+72|Negocios Lima Norte S.A.C.|977879432|Calle Venezuela 4071, Callao|20581987791|1
+73|Importadora San Martín S.A.C.|984210839|Jr. Mariátegui 465, Santiago de Surco|20600355458|1
+74|Abarrotes Rímac S.A.C.|944093244|Psje. Grau 3026, Surquillo|20834829127|1
+75|Servicios Generales Los Olivos S.A.C.|902582201|Psje. Argentina 3168, Los Olivos|20792819002|1
+76|Comercial Los Olivos de Conservas E.I.R.L.|915711649|Jr. La Marina 2949, Bellavista|20269818264|1
+77|Comercializadora San Borja de Insumos S.A.C.|995111744|Av. Faucett 2762, Pueblo Libre|20711944037|1
+78|Comercial Marañón S.A.C.|956963279|Av. Nicolás de Piérola 2292, Carabayllo|20567811299|1
+79|Alimentos Huascarán S.A.C.|928144976|Calle Colonial 4603, Carabayllo|20545296340|1
+80|Inversiones Inca de Galletas S.A.|988365506|Av. Argentina 2287, Breña|20996075436|1
+81|Agroindustrias Pueblo Libre de Enlatados S.A.A.|975003145|Av. Los Frutales 3844, Puente Piedra|20738799586|1
+82|Alimentos La Esperanza de Lácteos E.I.R.L.|901253739|Av. Abancay 790, San Borja|20823381507|1
+83|Distribuciones Misti S.A.C.|988375555|Psje. Las Palmeras 2191, La Perla|20348649320|1
+84|Distribuidora Ucayali S.A.A.|947354864|Av. Industrial 543, San Borja|20591488458|1
+85|Abarrotes Arequipa Norte de Productos Básicos S.A.A.|991889575|Jr. Javier Prado 1584, Los Olivos|20747731013|1
+86|Negocios del Sur de Panificación S.A.A.|919307336|Psje. Primavera 1136, Puente Piedra|20613823795|1
+87|Negocios Huascarán de Galletas S.A.C.|956898329|Psje. Venezuela 1279, Surquillo|20537228475|1
+88|Servicios Generales Surco de Bebidas S.A.A.|944224852|Calle Faucett 1628, Comas|20146337148|1
+89|Alimentos Central de Enlatados S.A.|904385817|Calle Venezuela 2758, Santa Anita|20832923291|1
+90|Agroindustrias Machu Picchu S.A.C.|928316632|Av. Metropolitana 4151, Miraflores|20137698821|1
+91|Grupo Titicaca de Enlatados S.R.L.|947897133|Av. Canadá 2999, Villa El Salvador|20380758084|1
+92|Importadora Huascarán S.A.C.|960787457|Av. Arequipa 1279, San Isidro|20590199398|1
+93|Representaciones Rímac de Bebidas S.A.|941775888|Av. Petit Thouars 2531, Ate|20537887444|1
+94|Distribuidora Los Andes de Insumos S.R.L.|997978025|Av. Colonial 961, Santiago de Surco|20618394701|1
+95|Grupo Machu Picchu de Abarrotes S.A.C.|998152473|Jr. Los Cedros 2086, Santiago de Surco|20195462772|1
+96|Agroindustrias del Sur S.R.L.|919796780|Calle Los Frutales 3251, Ate|20353138929|1
+97|Servicios Generales Continental de Aceites S.A.C.|946905982|Psje. La Marina 4710, El Agustino|20521277522|1
+98|Servicios Generales Nacional S.A.A.|966033042|Psje. Petit Thouars 3165, San Martín de Porres|20241812139|1
+99|Comercial del Pacífico S.A.C.|918955799|Av. Tacna 2689, Miraflores|20265115072|1
+100|Industrias Santa Rosa de Limpieza S.A.|917805780|Av. Las Palmeras 485, San Luis|20854761987|1
+101|Agroindustrias Santa Rosa S.R.L.|918288983|Calle Túpac Amaru 4537, Independencia|20448082581|1
+102|Corporación Rímac E.I.R.L.|979223283|Psje. Angamos 3375, Lince|20219955520|1
+103|Comercializadora Continental E.I.R.L.|937252781|Av. Argentina 3209, San Martín de Porres|20793661518|1
+104|Representaciones Misti de Menestras E.I.R.L.|990431634|Psje. Mariátegui 4740, Villa María del Triunfo|20211697718|1
+105|Grupo Andina de Abarrotes S.A.C.|979137298|Calle La Marina 653, Surquillo|20335579969|0
+106|Grupo Chavín de Conservas S.R.L.|979426079|Av. Arequipa 1963, Ventanilla|20127232297|1
+107|Comercializadora Rímac de Panificación S.R.L.|947967452|Av. Néstor Gambetta 4588, Lima|20499161086|1
+108|Abarrotes Pachacámac de Dulces S.A.C.|952136295|Psje. Tacna 1801, San Miguel|20992133903|1
+109|Grupo Rímac de Panificación S.A.C.|932840934|Av. Nicolás de Piérola 4855, Surquillo|20706870351|1
+110|Distribuidora Magdalena E.I.R.L.|984638849|Psje. Benavides 2973, Rímac|20552903961|1
+111|Industrias La Esperanza S.A.A.|989650133|Av. Los Eucaliptos 3324, Bellavista|20427496148|1
+112|Grupo San Martín S.A.C.|936179581|Calle Pachacútec 2731, San Miguel|20256932637|1
+113|Alimentos Misti S.A.C.|913875921|Av. Benavides 2039, Santa Anita|20963887192|1
+114|Negocios Inca de Productos Básicos S.A.A.|910761770|Calle Las Palmeras 2979, San Juan de Lurigancho|20275746224|1
+115|Abarrotes Los Olivos E.I.R.L.|961520299|Jr. Huaylas 3660, San Juan de Lurigancho|20432958532|1
+116|Servicios Generales Pueblo Libre S.A.C.|969943982|Psje. Garcilaso de la Vega 2173, Ate|20528371451|1
+117|Negocios Machu Picchu S.A.C.|972584441|Psje. Pachacútec 115, Chorrillos|20892647144|1
+118|Alimentos Titicaca E.I.R.L.|996156795|Psje. Alfonso Ugarte 3034, Callao|20719774335|1
+119|Inversiones Misti S.R.L.|990488015|Calle Huaylas 3245, San Miguel|20159082335|1
+120|Comercializadora Amazonas S.A.C.|959871988|Psje. Túpac Amaru 2468, Surquillo|20166742448|1
+121|Corporación Amazonas de Granos S.A.|919602780|Jr. Garcilaso de la Vega 3139, Jesús María|20240789893|1
+122|Industrias Los Olivos S.A.C.|960179677|Av. Argentina 2454, San Juan de Lurigancho|20914142891|1
+123|Agroindustrias Central S.A.C.|924013761|Jr. Tacna 711, Callao|20531336900|1
+124|Inversiones Machu Picchu S.A.C.|988181378|Jr. Brasil 1499, Santa Anita|20507532200|1
+125|Distribuciones Nacional de Dulces S.A.C.|953325719|Av. Néstor Gambetta 2450, Chaclacayo|20732025881|0
+126|Alimentos Santa Rosa S.A.C.|947613414|Calle Próceres 4022, Ventanilla|20303807676|1
+127|Importadora El Sol de Lácteos S.A.C.|933800530|Jr. Arequipa 2172, La Perla|20220898904|1
+128|Negocios Misti de Menestras E.I.R.L.|905977605|Jr. Separadora Industrial 4537, Breña|20393775816|1
+129|Grupo Nuevo Mundo de Dulces E.I.R.L.|906709072|Calle Tacna 1085, Independencia|20208572963|1
+130|Comercial Huascarán S.A.C.|901087526|Av. Separadora Industrial 2570, Villa María del Triunfo|20717616864|1
+131|Corporación Lima Norte S.A.C.|965398997|Jr. Perú 2056, Carabayllo|20632229098|1
+132|Importadora Amazonas S.A.|949677044|Av. Universitaria 2360, Magdalena del Mar|20402656426|1
+133|Servicios Generales Los Andes de Dulces E.I.R.L.|961141082|Av. Perú 4827, Ventanilla|20522014797|1
+134|Distribuciones Pueblo Libre de Panificación S.A.C.|994747818|Av. Petit Thouars 2282, Santiago de Surco|20328457998|0
+135|Corporación San Martín de Embutidos S.R.L.|980100052|Av. Colonial 4110, Comas|20110221305|1
+136|Servicios Generales Magdalena S.A.C.|933057030|Jr. Primavera 4225, Bellavista|20761359071|1
+137|Comercializadora Inca S.A.C.|935110203|Psje. Pachacútec 418, Comas|20637820932|1
+138|Corporación Lima Norte S.A.A.|916715529|Av. Universitaria 769, Surquillo|20694731148|1
+139|Agroindustrias Cóndor S.R.L.|957929923|Psje. El Derby 653, Chorrillos|20127330906|1
+140|Distribuidora Continental de Galletas S.A.|961581299|Psje. Arequipa 2492, La Perla|20787466029|1
+141|Distribuciones Los Olivos S.A.C.|966351676|Psje. Venezuela 2693, Magdalena del Mar|20175872966|1
+142|Industrias del Norte S.R.L.|936628290|Psje. Gambetta 221, Lurín|20456452940|1
+143|Abarrotes Continental de Aceites S.A.C.|942628370|Psje. Javier Prado 461, Rímac|20136253426|1
+144|Alimentos Nacional de Productos Básicos E.I.R.L.|970415178|Av. Arequipa 2011, San Isidro|20844698331|1
+145|Importadora Sol de Oro de Snacks S.R.L.|937827608|Av. Arequipa 4918, Santiago de Surco|20686645895|1
+146|Importadora Inca de Limpieza E.I.R.L.|907002238|Calle Industrial 3316, Carabayllo|20638939755|1
+147|Comercial Continental de Galletas S.A.C.|950135100|Calle Separadora Industrial 4069, Los Olivos|20527491691|1
+148|Servicios Generales Huascarán S.A.C.|951658509|Psje. Garcilaso de la Vega 4567, Lima|20416021750|1
+149|Distribuidora Lima Norte S.A.|922502152|Av. Javier Prado 1065, San Martín de Porres|20133604341|1
+150|Grupo Lima Sur S.A.C.|990823861|Av. Javier Prado 1181, La Victoria|20255684273|1
+151|Importadora del Sur de Snacks S.A.C.|963787760|Jr. Argentina 3045, San Miguel|20800791686|1
+152|Alimentos Central S.A.C.|976412974|Jr. Oscar R. Benavides 3408, Santiago de Surco|20288357294|0
+153|Negocios Marañón de Lácteos S.A.C.|905504965|Calle Argentina 4776, San Borja|20625148902|0
+154|Representaciones Magdalena S.A.C.|987710996|Jr. Huaylas 2445, Santiago de Surco|20621703031|1
+155|Inversiones Misti E.I.R.L.|926607568|Psje. Alfonso Ugarte 2999, San Martín de Porres|20427707653|1
+156|Distribuciones Los Olivos de Bebidas S.R.L.|903962209|Psje. Oscar R. Benavides 3457, Carabayllo|20334804012|1
+157|Distribuidora Surco E.I.R.L.|976002822|Av. Los Eucaliptos 238, San Martín de Porres|20903319268|1
+158|Servicios Generales Titicaca de Conservas E.I.R.L.|927820624|Jr. Los Frutales 613, Magdalena del Mar|20519413109|1
+159|Alimentos Lima Sur S.A.C.|977792141|Jr. Los Frutales 2474, San Miguel|20679666828|1
+160|Inversiones del Sur S.A.C.|999033212|Calle Tacna 4278, San Borja|20813747694|1
+161|Grupo Lima Norte S.A.A.|929471502|Psje. Javier Prado 1324, Villa María del Triunfo|20259351732|1
+162|Distribuciones del Norte de Menestras S.R.L.|998371763|Jr. Perú 1332, Pueblo Libre|20765542490|1
+163|Negocios Los Andes S.A.C.|959460965|Psje. Grau 2796, Ate|20493016009|0
+164|Servicios Generales La Esperanza S.R.L.|940837819|Jr. Néstor Gambetta 3548, Los Olivos|20157050096|1
+165|Distribuidora Los Andes de Bebidas S.A.C.|944461515|Calle Benavides 2126, Surquillo|20552807660|1
+166|Distribuidora del Norte de Embutidos S.A.C.|992188904|Psje. Morales Duárez 2812, Barranco|20152369434|1
+167|Agroindustrias Santa Rosa S.R.L.|918288983|Calle Túpac Amaru 4537, Independencia|20448082581|1
+168|Comercial Lima Sur S.A.|997951685|Jr. Venezuela 2300, Magdalena del Mar|20613303511|1
+169|Industrias Arequipa Norte de Abarrotes S.A.C.|980655856|Av. Perú 1584, Chaclacayo|20913893515|1
+170|Servicios Generales Titicaca de Lácteos E.I.R.L.|934056135|Calle Javier Prado 288, San Borja|20665752446|1
+171|Agroindustrias Los Olivos S.A.|943317914|Av. Colonial 4129, Lince|20261885701|1
+172|Representaciones Rímac de Limpieza S.A.|986918044|Av. Primavera 3630, Los Olivos|20845398845|1
+173|Alimentos Tahuantinsuyo S.R.L.|914395461|Psje. Túpac Amaru 3757, Independencia|20405612586|1
+174|Grupo Nacional de Galletas S.A.C.|966412202|Psje. Petit Thouars 4588, Carabayllo|20474924735|1
+175|Inversiones Marañón S.A.A.|978176887|Psje. Huaylas 4782, Santiago de Surco|20925458083|1
+176|Comercializadora Cusco Imperial de Fideos E.I.R.L.|955756605|Jr. Grau 4435, Chorrillos|20969190142|1
+177|Abarrotes Misti de Galletas S.A.C.|985316244|Psje. Los Cedros 653, La Perla|20762944686|1
+178|Importadora Pueblo Libre S.A.C.|957505807|Calle Los Cedros 4250, Carabayllo|20374469836|1
+179|Negocios Rímac E.I.R.L.|929383271|Calle Petit Thouars 2675, La Victoria|20873041693|1
+180|Inversiones Surco S.A.C.|987366747|Av. Abancay 3929, Chorrillos|20769647369|1
+181|Servicios Generales San Borja S.R.L.|913274404|Av. Universitaria 4780, San Borja|20742492045|1
+182|Comercializadora Chavín S.A.A.|935918381|Jr. Néstor Gambetta 2835, Bellavista|20384113703|1
+183|Servicios Generales Pachacámac de Lácteos S.A.A.|966271252|Av. Abancay 1269, Santiago de Surco|20820453949|1
+184|Negocios Pueblo Libre S.A.C.|935902710|Jr. Venezuela 4516, Santiago de Surco|20826341387|1
+185|Comercializadora Arequipa Norte S.A.C.|900714655|Jr. Oscar R. Benavides 1562, Villa El Salvador|20168455080|1
+186|Distribuciones Pampa Verde de Productos Básicos E.I.R.L.|922654908|Psje. Primavera 1502, San Isidro|20164654207|1
+187|Servicios Generales Huascarán de Limpieza S.A.C.|990619227|Jr. Perú 2011, Carabayllo|20556991244|1
+188|Distribuciones Nuevo Mundo S.A.C.|995593929|Psje. Canadá 3900, Ate|20906751942|1
+189|Grupo Cóndor S.A.C.|937526805|Calle Primavera 3434, Comas|20114918271|1
+190|Servicios Generales Nacional de Productos Básicos S.A.C.|976125398|Av. Angamos 3975, Ventanilla|20987830477|1
+191|Distribuidora Surco S.A.C.|962773264|Jr. Perú 1401, La Perla|20821772657|1
+192|Comercial Nacional S.A.C.|917261422|Jr. Arequipa 2731, Santa Anita|20489177189|1
+193|Servicios Generales Nuevo Mundo S.A.|960581885|Psje. Mariátegui 1692, Lurín|20306882610|1
+194|Agroindustrias Inca S.A.C.|975706016|Psje. Alfonso Ugarte 4056, Rímac|20215355595|1
+195|ALIMENTOS NACIONAL DE PRODUCTOS BÁSICOS E.I.R.L.|908352252|Av. Arequipa 2011, San Isidro|20844698331|1
+196|Corporación Arequipa Norte E.I.R.L.|917760342|Av. Alfonso Ugarte 2671, San Borja|20993563464|1
+197|Corporación Santa Rosa de Snacks S.R.L.|975474154|Calle Las Palmeras 1637, Miraflores|20432127967|1
+198|Representaciones Pachacámac de Cuidado Personal S.R.L.|930446181|Av. El Derby 2024, Miraflores|20622331676|1
+199|Alimentos Chavín E.I.R.L.|953216870|Calle El Derby 2454, Breña|20250309253|1
+200|Servicios Generales Ucayali S.A.C.|927255565|Av. Oscar R. Benavides 2639, La Perla|20220532829|1
+201|Alimentos del Sur S.R.L.|927973676|Calle Nicolás de Piérola 4042, Los Olivos|20622970661|1
+202|Grupo Surco S.A.A.|998409937|Psje. Los Cedros 2471, Rímac|20233389090|1
+203|Importadora Chavín de Embutidos S.A.|904718480|Calle Guardia Civil 1415, San Borja|20114076113|1
+204|Agroindustrias Cusco Imperial S.A.A.|940252196|Av. Las Palmeras 3673, Barranco|20438293095|1
+205|Agroindustrias Santa Rosa S.A.C.|908761375|Av. Huaylas 4997, La Perla|20732357255|1
+206|Agroindustrias Inca de Dulces S.A.C.|962492170|Calle Guardia Civil 4239, La Perla|20280614689|1
+207|Abarrotes Machu Picchu de Conservas E.I.R.L.|945222504|Av. Perú 791, Jesús María|20942359749|1
+208|Comercializadora Cóndor S.A.C.|968399568|Av. Nicolás de Piérola 1552, Los Olivos|20212477509|1
+209|Distribuidora Nuevo Mundo S.A.C.|997757488|Calle Aviación 775, Ate|20344579769|1
+210|Distribuciones Cusco Imperial S.A.A.|912376287|Av. Universitaria 2290, Independencia|20770188432|1
+211|Grupo Inca S.A.C.|933760012|Av. Gambetta 509, Rímac|20519037476|1
+212|Inversiones Sol de Oro E.I.R.L.|932825070|Av. Huaylas 3452, El Agustino|20949451608|1
+213|Comercializadora Continental de Enlatados S.A.C.|991381146|Av. Universitaria 1796, Villa El Salvador|20435992294|1
+214|Inversiones Arequipa Norte de Productos Básicos S.A.C.|916339285|Av. Universitaria 486, Villa El Salvador|20737482511|1
+215|Comercializadora Huascarán S.A.C.|935772108|Av. Angamos 3789, Santiago de Surco|20262058361|1
+216|Agroindustrias Tahuantinsuyo de Limpieza S.A.C.|952111168|Calle Brasil 4619, Ventanilla|20556073296|1
+217|Negocios Titicaca S.A.A.|912116844|Jr. Benavides 4626, Breña|20248234386|1
+218|Agroindustrias Sol de Oro de Galletas S.A.C.|940983943|Psje. Abancay 625, San Juan de Lurigancho|20353843908|1
+219|Grupo Machu Picchu E.I.R.L.|920404918|Av. Benavides 2006, Carabayllo|20877040144|1
+220|Distribuidora Los Andes de Granos S.A.A.|952003468|Jr. Venezuela 118, Chorrillos|20621831519|1
+221|Importadora Chavín E.I.R.L.|970533656|Av. Túpac Amaru 589, La Victoria|20736139287|1
+222|Distribuidora San Borja de Fideos S.A.C.|970015379|Av. Argentina 888, Jesús María|20158106249|1
+223|Abarrotes Tahuantinsuyo S.A.A.|994904529|Av. Canadá 1645, San Martín de Porres|20881413249|1
+224|Distribuciones Santa Rosa S.A.|918695360|Calle Tacna 1062, Miraflores|20853711781|1
+225|Abarrotes Misti S.A.|999517946|Jr. Pachacútec 1145, La Victoria|20753701649|1
+226|Representaciones Marañón de Conservas S.A.|955090083|Av. Los Frutales 2472, El Agustino|20750153683|1
+227|Comercial Sol de Oro de Conservas E.I.R.L.|950777394|Jr. Colonial 3049, La Victoria|20700245315|1
+228|Comercial Arequipa Norte de Granos S.A.C.|910340751|Av. Venezuela 4641, Lima|20464923676|1
+229|Inversiones Titicaca de Bebidas S.A.C.|945462685|Calle Brasil 996, Miraflores|20418972468|1
+230|Negocios Sol de Oro S.A.C.|926517033|Calle Mariátegui 3313, Independencia|20553084955|1
+231|Corporación Pampa Verde S.A.C.|934275560|Av. Huaylas 4914, San Borja|20830505068|1
+232|Importadora Magdalena S.R.L.|931785710|Jr. Faucett 2210, La Victoria|20200990979|1
+233|Importadora Continental S.A.A.|953959893|Av. Brasil 3190, Miraflores|20812552423|1
+234|Agroindustrias Andina S.A.|977521621|Jr. Huaylas 3541, San Juan de Lurigancho|20286266445|1
+235|Negocios Lima Sur de Menestras S.A.|946205548|Psje. Perú 4214, San Borja|20554814698|1
+236|Importadora Continental de Cuidado Personal S.A.|916258966|Jr. Industrial 2679, Callao|20621079141|1
+237|Distribuciones Surco S.A.A.|968636780|Av. Nicolás de Piérola 2647, La Victoria|20433063636|1
+238|Alimentos Nuevo Mundo de Enlatados S.A.C.|968188120|Calle Petit Thouars 714, Bellavista|20298561663|1
+239|Comercializadora del Pacífico de Abarrotes S.A.C.|990075142|Psje. Pachacútec 333, Villa María del Triunfo|20463984345|1
+240|Inversiones Cusco Imperial S.A.A.|944860719|Calle Petit Thouars 3357, Magdalena del Mar|20479749478|1
+241|Grupo Amazonas de Granos E.I.R.L.|931453025|Jr. Abancay 765, Villa María del Triunfo|20583132512|1
+242|Distribuciones Sol de Oro E.I.R.L.|920420468|Calle Morales Duárez 219, Los Olivos|20878554893|1
+243|Importadora Tahuantinsuyo de Granos S.A.|989794864|Av. Gambetta 3375, Bellavista|20741256101|1
+244|Servicios Generales Misti de Productos Básicos S.A.C.|968596903|Av. Los Cedros 2402, Puente Piedra|20958420588|1
+245|Distribuidora del Pacífico S.A.|946598658|Jr. Tacna 773, Independencia|20578771868|1
+246|Representaciones Pampa Verde S.A.C.|981296347|Calle Néstor Gambetta 4504, Rímac|20367564572|0
+247|Comercializadora del Sur S.A.C.|957438903|Av. Los Eucaliptos 550, San Borja|20185636586|1
+248|Abarrotes del Sur S.R.L.|992724329|Psje. Néstor Gambetta 3316, Lurín|20211514435|1
+249|Representaciones Santa Rosa S.A.C.|955408195|Av. Los Eucaliptos 1972, Villa María del Triunfo|20756989121|1
+250|Comercializadora Cusco Imperial S.A.A.|990574719|Calle Garcilaso de la Vega 4600, Chorrillos|20153249645|1
+251|Agroindustrias San Borja de Embutidos S.A.C.|942304054|Av. Primavera 3796, San Isidro|20381891551|1
+252|Importadora Los Andes S.A.A.|977926270|Av. Canadá 4121, Bellavista|20296948889|1
+253|Negocios Huascarán de Panificación S.R.L.|922925790|Psje. Canadá 3887, San Isidro|20236325858|1
+254|Importadora San Martín de Insumos S.A.C.|954860802|Av. Faucett 1708, Villa María del Triunfo|20558290669|1
+255|Distribuciones Tahuantinsuyo de Enlatados S.A.C.|943442531|Av. Argentina 1037, San Miguel|20522094651|1
+256|Comercializadora Pachacámac S.A.C.|965338232|Psje. Metropolitana 4101, Bellavista|20526573553|1
+257|Importadora Arequipa Norte S.A.C.|928498073|Av. Huaylas 3665, Ventanilla|20287817305|1
+258|Servicios Generales Continental de Aceites S.A.C.|965369540|Psje. La Marina 4710, El Agustino|20521277522|1
+259|Agroindustrias Santa Rosa de Limpieza S.A.C.|955479084|Jr. Huaylas 2107, Miraflores|20829350646|1
+260|Comercial Magdalena de Abarrotes E.I.R.L.|964413207|Calle Javier Prado 2131, Rímac|20233310728|1
+261|Distribuidora Pachacámac de Insumos E.I.R.L.|917840419|Jr. Alfonso Ugarte 525, San Borja|20653909935|1
+262|Importadora Misti de Insumos S.A.C.|953161759|Av. La Marina 2866, Comas|20359764210|1
+263|Corporación del Pacífico de Snacks S.A.C.|911145494|Jr. Mariátegui 4070, San Juan de Lurigancho|20383898821|1
+264|Agroindustrias Machu Picchu de Limpieza S.A.C.|944465370|Jr. Argentina 167, Rímac|20784280544|1
+265|Distribuidora Inca de Limpieza E.I.R.L.|941232501|Calle Primavera 2049, Santa Anita|20244620656|1
+266|Corporación Costa Verde de Limpieza S.A.|987648076|Av. Pachacútec 2628, Villa El Salvador|20642783271|0
+267|Negocios Cóndor de Panificación S.A.C.|957285476|Calle Los Eucaliptos 3693, Rímac|20570446607|1
+268|Importadora Lima Sur E.I.R.L.|951863544|Calle Huaylas 2396, Chorrillos|20395359348|1
+269|Distribuidora Costa Verde S.A.C.|994173572|Av. Las Palmeras 1111, Lima|20451189604|1
+270|Comercial Santa Rosa S.A.|961866941|Jr. Benavides 1721, San Borja|20515134434|1
+271|Negocios Lima Norte de Menestras S.A.C.|940886215|Jr. Las Palmeras 3991, San Juan de Lurigancho|20685642485|1
+272|Importadora Cusco Imperial de Aceites S.R.L.|921022985|Psje. Aviación 4417, Independencia|20304415071|1
+273|Industrias Tahuantinsuyo S.A.A.|948935491|Jr. Garcilaso de la Vega 3159, Santa Anita|20867211943|1
+274|Grupo Lima Norte de Snacks S.A.C.|931847684|Av. Petit Thouars 4951, Los Olivos|20682610043|1
+275|Grupo Pampa Verde de Lácteos S.A.|906377117|Av. Néstor Gambetta 2589, Santa Anita|20930565441|1
+276|Alimentos Misti de Snacks S.A.C.|933745926|Av. Brasil 1936, Villa El Salvador|20720886104|1
+277|Industrias Tahuantinsuyo S.A.C.|982864642|Psje. Mariátegui 2641, Villa María del Triunfo|20437871591|1
+278|Industrias Los Olivos de Galletas S.A.C.|936620229|Av. Universitaria 395, Santa Anita|20849619951|1
+279|Grupo La Esperanza S.A.C.|921037785|Psje. Las Palmeras 2131, Santa Anita|20493446127|1
+280|Representaciones Los Andes de Abarrotes S.A.A.|917158468|Av. Benavides 473, San Miguel|20157324196|0
+281|Importadora Machu Picchu S.A.C.|986303748|Jr. Angamos 1859, San Martín de Porres|20661326337|0
+282|Distribuciones Tahuantinsuyo de Enlatados S.A.C.|943442531|Av. Argentina 1037, San Miguel|20522094651|1
+283|Negocios Los Andes de Limpieza S.R.L.|949327960|Av. Túpac Amaru 4688, Independencia|20296872017|1
+284|Inversiones Cusco Imperial E.I.R.L.|970285241|Av. Venezuela 2314, Puente Piedra|20876170117|1
+285|Industrias Lima Norte S.A.C.|941546827|Psje. Gambetta 3115, Independencia|20276368746|1
+286|Industrias Machu Picchu S.A.C.|924094407|Jr. Arequipa 850, Chorrillos|20104514015|1
+287|Alimentos Tahuantinsuyo S.A.C.|971417659|Av. Canadá 2237, Breña|20262938248|1
+288|Importadora Sol de Oro de Embutidos S.A.C.|969416837|Av. Aviación 2096, Pueblo Libre|20987757338|1
+289|Abarrotes Cóndor S.A.C.|999584702|Calle Angamos 2591, Barranco|20941882022|1
+290|Corporación El Sol S.A.C.|964277515|Av. Mariátegui 3986, Lince|20907868096|1
+291|Servicios Generales Surco S.A.C.|926951835|Av. Primavera 2600, Bellavista|20297053265|1
+292|Abarrotes Lima Norte S.A.A.|953431255|Psje. Universitaria 1547, Surquillo|20595234833|1
+293|Inversiones Villa Real S.A.A.|954722567|Av. Canadá 4363, Jesús María|20595473668|1
+294|Negocios Cusco Imperial de Abarrotes S.A.C.|902993351|Calle Las Palmeras 3204, Chaclacayo|20598702749|1
+295|Inversiones Rímac de Menestras S.A.A.|901853976|Psje. Morales Duárez 4670, San Martín de Porres|20135157202|1
+296|GRUPO SAN MARTÍN E.I.R.L.|959586070|Av. Perú 4876, La Perla|20366813706|1
+297|Comercializadora Surco de Lácteos S.A.|979931531|Av. Los Frutales 428, El Agustino|20340859830|1
+298|Abarrotes Villa Real S.A.C.|906623345|Jr. Canadá 1624, Jesús María|20163807972|1
+299|Inversiones Ucayali S.A.C.|974074078|Calle Gambetta 4320, Surquillo|20794842656|1
+300|Representaciones Lima Sur S.A.C.|921960134|Av. Grau 3012, La Perla|20210796496|1
+301|Representaciones El Sol S.A.|977805764|Av. Aviación 470, Comas|20612609374|1
+302|Agroindustrias Surco de Fideos S.R.L.|956915175|Av. Los Cedros 2762, Jesús María|20274727391|1
+303|Corporación Central de Aceites S.A.C.|974537086|Calle Gambetta 4642, Surquillo|20639603441|0
+304|Corporación Andina S.A.C.|997246376|Calle Pachacútec 3732, Lurín|20875745663|1
+305|Importadora Ucayali S.R.L.|909226410|Av. Angamos 840, La Perla|20290994561|1
+306|Comercial Arequipa Norte S.A.A.|908011250|Av. Nicolás de Piérola 3026, Barranco|20277149363|1
+307|Grupo Continental de Productos Básicos S.A.C.|942115263|Jr. Faucett 2073, San Juan de Lurigancho|20620563979|1
+308|Distribuidora Villa Real de Productos Básicos S.A.C.|937420617|Calle Garcilaso de la Vega 3922, El Agustino|20736061601|1
+309|Negocios Los Andes de Limpieza S.R.L.|959142510|Av. Túpac Amaru 4688, Independencia|20296872017|1
+310|Alimentos Villa Real S.A.C.|915776311|Jr. Benavides 905, Santa Anita|20195912611|1
+311|Comercial Amazonas E.I.R.L.|979522907|Calle Las Palmeras 3960, Surquillo|20959407160|1
+312|Inversiones Costa Verde S.A.C.|947111125|Calle Pachacútec 3175, Callao|20553084424|1
+313|Importadora Andina E.I.R.L.|983332319|Calle Las Palmeras 397, Bellavista|20161264645|1
+314|Negocios Machu Picchu de Bebidas S.A.C.|959702940|Av. Néstor Gambetta 2440, Villa María del Triunfo|20827484556|1
+315|Servicios Generales Titicaca S.R.L.|934060164|Psje. Los Cedros 1125, Lurín|20677580063|1
+316|Agroindustrias del Pacífico de Bebidas S.A.C.|965708529|Jr. Abancay 1084, Carabayllo|20534295058|1
+317|Alimentos Marañón de Panificación S.A.C.|937102393|Av. Colonial 4179, La Victoria|20982261059|1
+318|Importadora Titicaca S.R.L.|939406080|Jr. Próceres 4809, San Isidro|20138958613|1
+319|Inversiones Cusco Imperial E.I.R.L.|970285241|Av. Venezuela 2314, Puente Piedra|20876170117|1
+320|Abarrotes Pampa Verde de Conservas S.R.L.|914783942|Jr. Alfonso Ugarte 3815, Jesús María|20794936219|1
+321|Inversiones Pueblo Libre de Limpieza S.A.A.|903516108|Psje. Perú 4250, La Perla|20559840824|1
+322|Corporación Santa Rosa S.A.C.|925270402|Calle Huaylas 2211, Carabayllo|20335174063|1
+323|Servicios Generales Nacional de Aceites S.A.|954930330|Av. Faucett 4295, Miraflores|20107439421|1
+324|Abarrotes Los Olivos E.I.R.L.|944814998|Jr. Huaylas 3660, San Juan de Lurigancho|20432958532|1
+325|Representaciones Costa Verde S.R.L.|911235217|Av. Nicolás de Piérola 2996, Rímac|20905835123|1
+326|Inversiones Arequipa Norte S.A.A.|991589375|Calle Los Cedros 4582, Villa María del Triunfo|20626557482|1
+327|Servicios Generales Costa Verde S.A.A.|914042361|Calle Abancay 2587, Magdalena del Mar|20265415882|1
+328|Importadora Marañón E.I.R.L.|974457860|Psje. Huaylas 3384, Villa El Salvador|20479688533|1
+329|Corporación Central de Aceites S.A.C.|974537086|Calle Gambetta 4642, Surquillo|20639603441|0
+330|Representaciones del Norte de Granos E.I.R.L.|938615086|Av. Oscar R. Benavides 1213, La Victoria|20495913946|1
+331|Negocios Marañón S.A.|921125913|Psje. Néstor Gambetta 520, Ate|20886136952|1
+332|Importadora Sol de Oro de Productos Básicos S.A.A.|988510856|Av. Morales Duárez 2992, La Perla|20502889622|1
+333|Agroindustrias Cusco Imperial S.A.|949635556|Jr. Guardia Civil 2450, Rímac|20967249085|1
+334|Negocios Arequipa Norte S.R.L.|925245732|Av. Huaylas 4188, Carabayllo|20867519077|1
+335|Industrias Jesús María S.A.A.|998612113|Av. Nicolás de Piérola 1095, El Agustino|20904265790|1
+336|Alimentos Surco de Insumos S.A.A.|938694134|Av. Canadá 3493, San Luis|20237398808|0
+337|Inversiones Costa Verde S.A.C.|947111125|Calle Pachacútec 3175, Callao|20553084424|1
+338|Distribuidora San Martín de Lácteos S.R.L.|983540950|Av. Perú 4795, Surquillo|20861676766|1
+339|Negocios Tahuantinsuyo de Panificación S.A.C.|947633558|Psje. Los Frutales 2747, La Victoria|20528180630|1
+340|Negocios El Sol S.A.C.|919052717|Jr. Los Frutales 4363, Breña|20301550431|1
+341|Corporación Santa Rosa E.I.R.L.|930216526|Psje. Alfonso Ugarte 162, Independencia|20742352618|1
+342|Distribuidora El Sol de Conservas S.A.C.|914413454|Av. Los Cedros 2172, Miraflores|20742918417|1
+343|Negocios Surco de Limpieza S.A.C.|992789512|Av. Faucett 961, Comas|20953541671|1
+344|Negocios Surco de Fideos S.A.|998057365|Calle Colonial 102, Miraflores|20930757960|1
+345|COMERCIAL SURCO DE ACEITES S.A.C.|917109529|Av. Guardia Civil 3598, San Juan de Lurigancho|20324884760|1
+346|Abarrotes Ucayali de Granos S.A.A.|925011106|Av. Canadá 3715, San Isidro|20738636911|1
+347|Comercial Surco de Aceites S.A.C.|937540617|Av. Guardia Civil 3598, San Juan de Lurigancho|20324884760|1
+348|Abarrotes Cóndor de Abarrotes S.A.A.|997459506|Av. Universitaria 4501, San Martín de Porres|20488081501|1
+349|Servicios Generales Central S.A.C.|954341393|Calle Benavides 3122, Pueblo Libre|20639882293|1
+350|Distribuciones Lima Norte de Dulces S.A.C.|914346130|Psje. Alfonso Ugarte 1718, San Borja|20916747790|1
